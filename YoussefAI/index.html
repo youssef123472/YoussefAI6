@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YoussefAI</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-purple-600 via-pink-500 to-red-500 min-h-screen text-white">
+<header class="flex justify-between p-4 font-bold text-xl">
+<span>YoussefAI</span>
+<nav class="space-x-4">
+<a href="index.html">AI</a>
+<a href="about.html">About Me</a>
+<a href="coming-soon.html">Coming Soon</a>
+</nav>
+</header>
+
+<div class="border-2 border-dashed p-4 text-center m-4">
+📢 الإعلانات هي الوسيلة الوحيدة لدعمنا ❤️
+</div>
+
+<div class="max-w-xl mx-auto bg-white text-black p-4 rounded">
+<div id="chatBox" class="h-64 overflow-y-auto mb-2"></div>
+<input id="userInput" class="w-full border p-2" placeholder="اكتب سؤالك هنا">
+<button onclick="sendMessage()" class="w-full bg-purple-600 text-white p-2 mt-2">إرسال</button>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
